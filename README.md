@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tirbar – Brawl Stars Predictions API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tirbar.pl/
+Tirbar provides an independent Brawl Stars win‑probability forecasting API designed for sportsbooks, esports publishers, data providers and trading teams. The service delivers pre‑match win probabilities, historical benchmarks and commercial forecasts in a structured JSON format, accompanied by an OpenAPI specification and integration guidance. It aims to enable businesses to incorporate reliable esports predictions into betting, analytics and gaming platforms.
+
+**Areas:** Company · Brawl Stars · Esports · Forecasting · API
+
+## Tirbar – Brawl Stars Predictions API on APIs.io
+
+Everything profiled for Tirbar – Brawl Stars Predictions API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tirbar-brawl-stars-predictions-api/](https://apis.io/providers/tirbar-brawl-stars-predictions-api/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Tirbar Commercial Forecasts API](https://apis.io/apis/tirbar-brawl-stars-predictions-api/tirbar-commercial-forecasts-api/) — Provides win‑probability forecasts for Brawl Stars matches. Includes pre‑match probabilities, historical benchmarks and commercial forecasts.
+- [Tirbar – Brawl Stars Predictions API Client API](https://apis.io/apis/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-client-api/) — The Client API from Tirbar – Brawl Stars Predictions API, for client.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tirbar – Brawl Stars Predictions API Agentic Access](https://apis.io/agentic-access/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tirbar Brawl Stars Predictions Api Context](https://apis.io/jsonld/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tirbar – Brawl Stars Predictions API API Rules](https://apis.io/rules/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tirbar – Brawl Stars Predictions API Authentication](https://apis.io/security/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-authentication/)
+- [Tirbar – Brawl Stars Predictions API Domain Security](https://apis.io/security/tirbar-brawl-stars-predictions-api/tirbar-brawl-stars-predictions-api-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tirbar.pl/)
+- [Documentation](https://tirbar.pl/api-overview/)
+- [API reference](https://tirbar.pl/openapi.json)
+- [Pricing](https://tirbar.pl/#pilot-en)
+- [Support](https://tirbar.pl/#pilot-en)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.30.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 59.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 19.1 |
+
+**Agent readiness 35.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tirbar-brawl-stars-predictions-api/](https://apis.io/providers/tirbar-brawl-stars-predictions-api/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tirbar – Brawl Stars Predictions API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tirbar-brawl-stars-predictions-api/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
